@@ -99,7 +99,7 @@ The contract implements the standard ERC20 interface with basic transfer, approv
 📌 **Key details**:
 
 - **Symbol**: `MYT`
-- \*\*Name: `MYToken Coin`
+- **Name**: `MYToken Coin`
 - **Decimals**: `2`
 - **Initial Supply**: `1,000,000 MYT` (assigned to the contract creator)
 - Based on the **ERC20** standard for wallet and DApp compatibility.
@@ -172,4 +172,5 @@ allowance("0x1234...", "0xABCD...")
 transferFrom("0x1234...", "0xABCD...", 300)
 // Transfers 300 MYT from "0x1234..." to "0xABCD..." using allowance
 ```
+
 
